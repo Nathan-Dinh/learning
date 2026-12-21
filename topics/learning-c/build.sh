@@ -1,1 +1,0 @@
-gcc src/program.c -o program
